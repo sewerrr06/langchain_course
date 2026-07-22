@@ -1,0 +1,77 @@
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+share/python-wheels/
+
+# uv / packaging
+uv-cache/
+.uv/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.cache/
+
+# Type checkers & linters
+.mypy_cache/
+.ruff_cache/
+.ty_cache/
+.pytype/
+.pyre/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# LangChain / LangSmith / local vector stores
+.langsmith/
+.langchain.db
+*.db
+chroma/
+.chroma/
+faiss_index/
+*.faiss
+*.pkl
+*.pickle
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs & local runtime
+*.log
+logs/
+tmp/
+temp/
+.local/
